@@ -1,0 +1,283 @@
+*{
+    /* border: 1px solid purple; */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.navbar1{
+    display: flex;
+    justify-content: left;
+}
+.navbar1 button{
+    margin-left: 15px;
+    height: 50px;
+    width: 150px;
+    padding: 10px, 23px, 10px, 23px;
+    border-radius: 5px;
+    background-color: rgb(185, 131, 235);
+}
+.navbar2 button{
+    margin-left: 15px;
+    height: 50px;
+    width: 150px;
+    padding: 10px, 23px, 10px, 23px;
+    border-radius: 5px;
+    background-color: rgb(185, 131, 235);
+}
+.nav1{
+    display: flex;
+    justify-content: space-between;
+
+}
+.navbar2{
+    display: flex;
+    justify-content: right;
+}
+.navbar3{
+    display: flex;
+    justify-content: center;
+}
+.navbar3 a{
+    margin: 15px;
+}
+.nav2{
+    background-color: #ccc;
+}
+
+.hero img{
+    width: fit-content;
+    height: 600px;
+}
+.heroMain{
+    width: 100%;
+    height: 700px;
+    background-image: url('hero.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.qL{
+    height: 180px;
+    width: 300px;
+    margin: 15px;
+    border-radius: 20px;
+    background-color: #f2e2fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.qL:hover{
+    background-color: #f2e2fb;
+    box-shadow: 0 0 20px #4c1bd2;
+    transition: 0.6s;
+    transform: translateY(-8px);
+    text-shadow: 0 0 37px #7e14b4;
+    cursor: pointer;
+}
+.qL h3{
+    justify-content: center;
+}
+
+.oC {
+    height: 380px;
+    width: 300px;
+    margin: 15px;
+    border-radius: 20px;
+    background-color: #f2e2fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.oC:hover{
+    background-color: #f2e2fb;
+    box-shadow: 0 0 20px #4c1bd2;
+    transition: 0.6s;
+    transform: translateY(-8px);
+    text-shadow: 0 0 37px #7e14b4;
+    cursor: pointer;
+}
+.Ad {
+    width: 100%;
+    height: 700px;
+    background-image: url('Ad1.png');
+    background-size: cover;
+    background-position: center;
+}
+.tJ{
+    height: 180px;
+    width: 600px;
+    margin: 15px;
+    border-radius: 20px;
+    background-color: #f2e2fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tJ:hover{
+    background-color: #f2e2fb;
+    box-shadow: 0 0 20px #4c1bd2;
+    transition: 0.6s;
+    transform: translateY(-8px);
+    text-shadow: 0 0 37px #7e14b4;
+    cursor: pointer;
+}
+
+body{
+    background-color: #fcf8fd;
+}
+
+.year{
+    margin-top: 0px;
+    margin-left: 30px;
+}
+
+
+.mainSection1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: xx-large;
+    margin-top: 50px;
+    color: rgb(115, 29, 144);
+    background-color: #f9e8ff;
+
+}
+.big{
+    margin-left: 10%;
+    margin-right: 10%;
+    display: flex;
+    flex-wrap: wrap;
+    border-color:rgb(115, 29, 144) ;
+    border-top: 3px;
+    border-bottom: 3px;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-bottom: 100px;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f9e8ff;
+}
+.small{
+    height: 180px;
+    width: 300px;
+    margin: 15px;
+    border-radius: 20px;
+    background-color: #f2e2fb;
+}
+.hero{
+    display: flex;
+    height: 120px;
+
+}
+.imgHolder{
+    height: 80px;
+    width: 80px;
+    border-radius: 9999px;
+    margin: 20px;
+    border: 1px solid purple;
+}
+.profilePciture {
+    border-radius: 9999px;
+}
+
+footer{
+    margin: 0px;
+    padding: 0px;
+}
+.footerSection1{
+    display: flex;
+    background-color: rgb(127, 75, 176);
+}
+.Line1{
+    font-size: xx-large;
+    color: rgb(230, 230, 74);
+    margin-left: 150px;
+    
+}
+.Line2{
+    font-size: xx-large;
+    color: white;
+    margin-left: 150px;
+}
+
+.footEnq{
+    margin-top: 15px;
+    margin-left: 400px;
+    height: 50px;
+    width: 150px;
+    padding: 10px, 23px, 10px, 23px;
+    border-radius: 5px;
+    background-color: rgb(185, 131, 235);
+}
+button:hover{
+    background-color: rgb(154, 82, 231);
+    box-shadow: 0 0 20px #4c1bd2;
+    transition: 0.6s;
+    transform: translateY(-8px);
+    text-shadow: 0 0 37px #7e14b4;
+}
+.small:hover{
+    background-color: #f2e2fb;
+    box-shadow: 0 0 20px #4c1bd2;
+    transition: 0.6s;
+    transform: translateY(-8px);
+    text-shadow: 0 0 37px #7e14b4;
+}
+
+.address{
+    display: flex;
+    background-color: lightgray;
+}
+.addressDiv1{
+    margin: 50px;
+
+}
+.addressDiv2{
+    margin: 50px;
+    background-color: rgb(127, 75, 176);
+    height: 250px;
+    width: 650px;
+    border-radius: 15px;
+}
+.socialMedia{
+    display: flex;
+    color: white;
+
+}
+.socialMediaChild{
+    margin: 5px;
+}
+.Download{
+    display: flex;
+    margin: 50px;
+    border-radius: 15px;
+}
+.AppStore{
+    height: 70px;
+    width: 250px
+}
+
+.socialChild1{
+    border-radius: 9999px;
+}
+
+.mainFooter{
+    display: flex;
+}
+.ResourcesST{
+    margin-left: 300px;
+}
+
+hr{
+    border: none;
+    height: 1px;
+    background-color: #ccc;
+    margin: 10px 0;
+}
